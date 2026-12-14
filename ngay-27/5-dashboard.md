@@ -12,7 +12,7 @@
 | BÁO SỚM | L1 | Độ phẳng W6/W4 | Đợt 3: 13 ÷ 20 = 65% (đợt 1: 94,6%; đợt 2: 94,1%) | ≥97,4 / 91,8–97,4 / <91,8% | TỰ TÍNH | G1 | ĐỎ |
 | BÁO SỚM | L2 | Kích hoạt ngày đầu | 4.080 ÷ 12.000 = 34% | chưa có mốc | TỰ ĐO | L1 | XÁM |
 | BÁO SỚM | L3 | Chi phí AI top 10% | 85.000đ (số Khối 1, chưa đo lại) | ≤51.700 / đến 99.000 / >99.000đ | TỰ TÍNH | G2 | VÀNG |
-| VẬN HÀNH | O1 | Chuyển đổi D35 | 5,1% (đề ghi "dùng thử → trả tiền") | ≥5,6 / 2,1–5,6 / <2,1% | NGÀNH | G2 | VÀNG |
+| VẬN HÀNH | O1 | Chuyển đổi D35 | 5,1% (giả định: "dùng thử → trả tiền" của đề là đăng ký → trả tiền, vì 610 ÷ 12.000 ≈ 5,1%) | ≥5,6 / 2,1–5,6 / <2,1% | NGÀNH | G2 | VÀNG |
 | VẬN HÀNH | O2 | Chi phí AI / doanh thu | (610 × 28.000 + 9.000 × 2.500) ÷ (610 × 99.000) = 65,5% | ≤29,3 / 29,3–52,2 / >52,2% | TỰ TÍNH | G2 | ĐỎ |
 | VẬN HÀNH | O3 | Gia hạn lần đầu | chưa đến kỳ | ≥57,9 / 30,2–57,9 / <30,2% | NGÀNH | G1 | XÁM |
 | KẾT QUẢ | G1 | Rời bỏ hằng tháng | chưa đủ 2 kỳ | ≤5,6 / 5,6–8,5 / >8,5% | TỰ TÍNH | | XÁM |
@@ -34,7 +34,7 @@
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
 | Ngày 30 (13/01/2027) | Số người đợt 3 đã rời bỏ được phỏng vấn (cổng học) | ≥ 15 người | File ghi chép phỏng vấn, có bảng gom lý do rời bỏ | FIX: đổi cách mời (gọi điện, có quà) và làm trong 14 ngày |
-| Ngày 60 (12/02/2027) | L1 của đợt đăng ký tuần 28/12/2026, không chạy chiến dịch lớn | ≥ 91,8% | Báo cáo giữ chân theo đợt, xuất từ bảng sự kiện | PIVOT: thu hẹp sang nhóm họp đều hằng tuần, đổi thông điệp và kênh |
+| Ngày 60 (12/02/2027) | L1 của đợt đăng ký tuần 21/12/2026, không chạy chiến dịch lớn | ≥ 91,8% | Báo cáo giữ chân theo đợt, xuất từ bảng sự kiện | PIVOT: thu hẹp sang nhóm họp đều hằng tuần, đổi thông điệp và kênh |
 | Ngày 90 (14/03/2027) | O2 trong 30 ngày gần nhất | ≤ 52,2% | Hoá đơn nhà cung cấp mô hình và báo cáo cổng thanh toán | KILL: bỏ gói miễn phí và quảng cáo trả phí như đường tăng trưởng |
 
 - KILL CRITERIA: Nếu đến ngày 14/03/2027 hoàn vốn CAC vẫn trên 8,9 tháng và đợt mới nhất đủ W6 có W6/W4 dưới 91,8%, dừng bán Keeply cho cá nhân bằng quảng cáo trả phí.
