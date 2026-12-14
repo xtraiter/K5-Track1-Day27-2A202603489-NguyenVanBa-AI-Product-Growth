@@ -1,31 +1,31 @@
 # Trạm 1 · Chốt mô hình và lấy bộ chỉ số
 
-Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực tế hôm nay**, không theo kế hoạch năm sau. Giữ nguyên chữ trước dấu `:` để script đọc được.
+Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Bài A · Keeply.
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: cá nhân tự bấm thanh toán gói tháng 99.000đ; không có công ty hay đối tác ký thay.
+- Ai dùng: chính cá nhân đó cài app và ghi biên bản cuộc họp của mình; người dùng miễn phí (3 cuộc họp mỗi tháng) cũng là cá nhân tự cài.
+- Chạm người dùng cuối: Không có trung gian, vì Keeply tiếp xúc thẳng người dùng qua app, giữ dữ liệu sử dụng và thương hiệu của mình.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Chúng tôi là B2C vì tiền đến từ chính cá nhân cài app, người trả tiền cũng là người dùng, và chúng tôi chạm họ trực tiếp qua app Keeply không qua trung gian.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
+Lưu ý: tôi không có slide "Bộ chỉ số B2C / B2B / B2B2C" trong deck Day 27 khi làm bài. Bảng dưới là bộ B2C tự tổng hợp từ tài liệu lab và Khối 1, không phải bản chép từ deck.
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Kích hoạt ngày đầu (ghi xong một biên bản) | Đo được hôm nay | Bảng sự kiện app: đăng ký và hoàn tất biên bản |
+| Đường giữ chân theo đợt tuần | Đo được hôm nay | Bảng sự kiện app, nhóm theo tuần đăng ký |
+| Chuyển đổi sang trả tiền | Đo được hôm nay | Cổng thanh toán ghép với bảng tài khoản |
+| Chi phí AI mỗi người trả tiền và nhóm 10% dùng nặng | Đo được hôm nay | Khối 1; hoá đơn nhà cung cấp mô hình ghép log theo tài khoản |
+| Chi phí AI người dùng miễn phí | Đo được hôm nay | Khối 1: 2.500đ/người/tháng |
+| CAC trả tiền | Đo được hôm nay | Khối 1: 420.000đ; hệ thống quảng cáo |
+| Gia hạn lần đầu của gói tháng | Chưa đo được, làm được trong 2 tuần | Cần báo cáo gia hạn từ cổng thanh toán; số đầu tiên chỉ có khi đợt trả tiền đầu đến kỳ |
+| Rời bỏ hằng tháng của người trả tiền | Chưa đo được, làm được trong 2 tuần | Cần sự kiện huỷ / không gia hạn và đủ 2 kỳ thanh toán |
+| LTV thực tế | Chưa đo được, làm được trong 2 tuần | Báo cáo dựng được ngay nhưng giá trị chỉ đáng tin sau nhiều kỳ rời bỏ |
+| Lý do người dùng rời bỏ | Chưa biết cách đo | Người bỏ app hiếm khi trả lời khảo sát; chưa biết cách lấy mẫu không lệch |
