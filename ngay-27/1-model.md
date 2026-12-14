@@ -25,7 +25,9 @@ Lưu ý: tôi không có slide "Bộ chỉ số B2C / B2B / B2B2C" trong deck Da
 | Chi phí AI mỗi người trả tiền và nhóm 10% dùng nặng | Đo được hôm nay | Khối 1; hoá đơn nhà cung cấp mô hình ghép log theo tài khoản |
 | Chi phí AI người dùng miễn phí | Đo được hôm nay | Khối 1: 2.500đ/người/tháng |
 | CAC trả tiền | Đo được hôm nay | Khối 1: 420.000đ; hệ thống quảng cáo |
-| Gia hạn lần đầu của gói tháng | Chưa đo được, làm được trong 2 tuần | Cần báo cáo gia hạn từ cổng thanh toán; số đầu tiên chỉ có khi đợt trả tiền đầu đến kỳ |
-| Rời bỏ hằng tháng của người trả tiền | Chưa đo được, làm được trong 2 tuần | Cần sự kiện huỷ / không gia hạn và đủ 2 kỳ thanh toán |
+| Gia hạn lần đầu của gói tháng | Chưa đo được, làm được trong 2 tuần | Dựng báo cáo gia hạn từ cổng thanh toán; số đầu tiên khoảng 31/01/2027 khi đợt đầu đến kỳ |
+| Rời bỏ hằng tháng của người trả tiền | Chưa đo được, làm được trong 2 tuần | Gắn sự kiện huỷ / không gia hạn; số đầu tiên khoảng 28/02/2027 sau 2 kỳ thanh toán |
+| Chi phí AI toàn bộ trên doanh thu | Đo được hôm nay | Hoá đơn nhà cung cấp mô hình và cổng thanh toán |
+| Hoàn vốn CAC | Đo được hôm nay | CAC từ Khối 1 và lãi gộp sau chi phí AI |
 | LTV thực tế | Chưa đo được, làm được trong 2 tuần | Báo cáo dựng được ngay nhưng giá trị chỉ đáng tin sau nhiều kỳ rời bỏ |
 | Lý do người dùng rời bỏ | Chưa biết cách đo | Người bỏ app hiếm khi trả lời khảo sát; chưa biết cách lấy mẫu không lệch |

@@ -115,5 +115,5 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
 - Đèn bật trước: L1, độ phẳng đường giữ chân W6/W4 của đợt mới nhất đang 65% (mức đỏ là dưới 91,8%), màu ĐỎ.
-- Luật chạy đầu tiên: Luật 1, vì đợt 3 sau chiến dịch quảng cáo chỉ còn 13% ở W6 so với 20% ở W4 (65% < 91,8%), nên dừng chiến dịch đó.
-- Tôi sẽ KHÔNG: đổ thêm quảng cáo để bù số người rơi, khi hoàn vốn CAC đã là 12,3 tháng so với mục tiêu 6.
+- Luật chạy đầu tiên: Luật 2, vì chi phí AI đang chiếm 65,5% doanh thu (đỏ trên 52,2%) với 610 người trả tiền, nên cắt gói miễn phí còn 2 cuộc họp cho một nửa tài khoản mới.
+- Tôi sẽ KHÔNG: tăng quảng cáo để doanh thu che tỷ lệ chi phí, và không hạ chất lượng biên bản của người trả tiền.
