@@ -17,7 +17,9 @@ Nguồn NGÀNH là báo cáo RevenueCat State of Subscription Apps 2026 (https:/
 
 ## Phép tính TỰ TÍNH
 
-Giả định chung: chưa trừ phí cửa hàng ứng dụng và phí thanh toán (Khối 1 không cho), nên các ngưỡng này còn dễ hơn thực tế.
+Giả định chung: phí cửa hàng ứng dụng và phí thanh toán tính bằng 0 vì Khối 1 không cho số.
+
+Cách hai nhóm đèn khớp nhau: G1 và L1 tính trên lãi gộp của người trả tiền (71.000đ), còn chi phí người dùng miễn phí do O2 và G2 canh riêng, mỗi đèn chỉ canh một nguyên nhân. Hai nhóm khớp nhau khi O2 xanh: tổng chi phí AI ≤ 29.000đ cho mỗi người trả tiền → lãi gộp ≥ 70.000đ → rời bỏ tối đa để LTV/CAC ≥ 3 là 70.000 ÷ 1.260.000 ≈ 5,6%, đúng bằng ngưỡng xanh của G1. Vì vậy G1 và L1 chỉ được đọc là an toàn khi O2 xanh; O2 đỏ thì xử lý theo Luật 2 trước, dù G1 còn xanh.
 
 ### G1
 
