@@ -1,49 +1,42 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Cách làm: [docs/06](../docs/06-tram-4-luat.md). Ngưỡng lấy từ [3-thresholds.md](3-thresholds.md).
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L1 ⏹
+- NẾU: L1 < 91,8%
+- TRONG: 1 đợt đăng ký, đoạn W4 → W6
+- VÀ: đợt có ≥ 500 người
+- THÌ: dừng chiến dịch quảng cáo đã mang đợt đó về và gọi 15 người của đợt đã ngừng ghi biên bản
+- KHÔNG THÌ: không đổ thêm quảng cáo để bù số người rơi
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · O2 ⏹
+- NẾU: O2 > 52,2%
+- TRONG: 30 ngày gần nhất
+- VÀ: có ≥ 200 người trả tiền
+- THÌ: cắt gói miễn phí từ 3 xuống 2 cuộc họp mỗi tháng cho một nửa tài khoản mới, so với nửa còn lại
+- KHÔNG THÌ: không hạ chất lượng biên bản của người trả tiền và không tăng quảng cáo để doanh thu che tỷ lệ
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · L3
+- NẾU: L3 > 99.000đ
+- TRONG: 2 cửa sổ 30 ngày liên tiếp
+- VÀ: nhóm top 10% có ≥ 50 người
+- THÌ: giới hạn số phút trong gói 99.000đ và tách gói riêng cho người dùng nhiều, báo trước 30 ngày
+- KHÔNG THÌ: không âm thầm khoá tính năng và không tăng giá cho toàn bộ người dùng
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O1
+- NẾU: O1 < 2,1%
+- TRONG: 2 đợt đăng ký liên tiếp
+- VÀ: mỗi đợt ≥ 1.000 người
+- THÌ: đóng băng việc làm tính năng mới 2 tuần và đặt paywall ở cuộc họp thứ 2 cho một nửa người mới
+- KHÔNG THÌ: không giảm giá gói để mua tỷ lệ chuyển đổi
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
-
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · G2 ⏹
+- NẾU: G2 > 8,9 tháng
+- TRONG: 30 ngày gần nhất
+- VÀ: có ≥ 200 người trả tiền
+- THÌ: dừng tăng ngân sách và tắt từng kênh quảng cáo có hoàn vốn trên 8,9 tháng
+- KHÔNG THÌ: không làm đẹp CAC bằng cách tính người dùng miễn phí là khách đã mua
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi cắt gói miễn phí hoặc đổi paywall (đẩy O2 xuống, O1 lên), L2 không được giảm quá 3 điểm % so với 4 tuần trước khi đổi; giảm quá thì bỏ thay đổi đó, dù O1 hoặc O2 đẹp hơn.
